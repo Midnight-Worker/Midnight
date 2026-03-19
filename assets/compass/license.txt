@@ -1,0 +1,11 @@
+Model Information:
+* title:	Drafteble Compass
+* source:	https://sketchfab.com/3d-models/drafteble-compass-9a6644987ace4978bb9e78f9e7f23b15
+* author:	OleJu (https://sketchfab.com/OleJu)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Drafteble Compass" (https://sketchfab.com/3d-models/drafteble-compass-9a6644987ace4978bb9e78f9e7f23b15) by OleJu (https://sketchfab.com/OleJu) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

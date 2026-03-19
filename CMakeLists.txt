@@ -14,11 +14,12 @@ qt_add_executable(appMidnight
 )
 
 qt_add_qml_module(appMidnight
-    URI QmlDev
+    URI QmlMidnight
     QML_FILES
         Main.qml
         MainPage.qml
         SettingsPage.qml
+        Susi.qml
 )
 
 set_target_properties(appMidnight PROPERTIES

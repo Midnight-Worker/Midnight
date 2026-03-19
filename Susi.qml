@@ -15,7 +15,7 @@ Node {
     // Nodes:
     Model {
         id: suzanne
-        objectName: "Suzanne"
+        objectName: "Susi"
         source: "meshes/suzanne_mesh.mesh"
         materials: [
             principledMaterial

@@ -57,7 +57,7 @@ public:
             return liveUrl;
         }
 
-        QString fallback = QString("qrc:/qt/qml/QmlDev/%1").arg(fileName);
+        QString fallback = QString("qrc:/qt/qml/QmlMidnight/%1").arg(fileName);
         qDebug() << "Using FALLBACK for" << pageName << ":" << fallback;
         return fallback;
     }
@@ -113,7 +113,7 @@ int main(int argc, char *argv[])
         Qt::QueuedConnection
         );
 
-    engine.loadFromModule("QmlDev", "Main");
+    engine.loadFromModule("QmlMidnight", "Main");
 
     return app.exec();
 }
